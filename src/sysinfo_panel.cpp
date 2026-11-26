@@ -62,6 +62,7 @@ SysInfoPanel::SysInfoPanel(KWebSocketClient &c
   , left_cont(lv_obj_create(cont))
   , right_cont(lv_obj_create(cont))
   , network_label(lv_label_create(right_cont))
+  , version_label(lv_label_create(right_cont))
     // display sleep
   , disp_sleep_cont(lv_obj_create(left_cont))
   , display_sleep_dd(lv_dropdown_create(disp_sleep_cont))
@@ -124,6 +125,8 @@ SysInfoPanel::SysInfoPanel(KWebSocketClient &c
   lv_obj_set_size(right_cont, LV_PCT(40), LV_PCT(100));
   lv_obj_set_flex_flow(right_cont, LV_FLEX_FLOW_COLUMN);
   lv_obj_set_flex_align(right_cont, LV_FLEX_ALIGN_START, LV_FLEX_ALIGN_START, LV_FLEX_ALIGN_START);
+  lv_obj_set_flex_grow(network_label, 1);  // версия — в самом низу колонки
+  lv_label_set_text(version_label, "GuppyScreen Version\n\t" GS_VERSION);
 
   Config *conf = Config::get_instance();
   lv_obj_t *l = lv_label_create(disp_sleep_cont);
@@ -352,8 +355,7 @@ void SysInfoPanel::foreground() {
     auto ip = KUtils::interface_ip(iface);
     network_detail.push_back(fmt::format("\t{}: {}", iface, ip));
   }
-  lv_label_set_text(network_label, fmt::format("{}\n\nGuppyScreen\n\tVersion: " GS_VERSION,
-                                               fmt::join(network_detail, "\n")).c_str());
+  lv_label_set_text(network_label, fmt::format("{}", fmt::join(network_detail, "\n")).c_str());
 }
 
 #ifdef GUPPY_FF5M

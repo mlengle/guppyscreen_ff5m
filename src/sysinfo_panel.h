@@ -34,6 +34,7 @@ class SysInfoPanel {
   lv_obj_t *left_cont;
   lv_obj_t *right_cont;
   lv_obj_t *network_label;
+  lv_obj_t *version_label;  // внизу колонки
 
   lv_obj_t *disp_sleep_cont;
   lv_obj_t *display_sleep_dd;
