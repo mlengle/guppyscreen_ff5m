@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: buildroot 2024.11.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 15:27+0100\n"
+"POT-Creation-Date: 2026-11-30 19:34+0100\n"
 "PO-Revision-Date: 2025-04-16 14:44+0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../print_panel.cpp:74
+#: ../print_panel.cpp:75
 msgid " A-Z"
 msgstr " A-Z"
 
-#: ../print_panel.cpp:73
+#: ../print_panel.cpp:74
 msgid " Changed"
 msgstr " Alterado"
 
-#: ../print_panel.cpp:72
+#: ../print_panel.cpp:73
 msgid " Refresh"
 msgstr " Atualizar"
 
-#: ../guppyscreen.cpp:108 ../guppyscreen.cpp:284 ../init_panel.cpp:27
+#: ../guppyscreen.cpp:122 ../guppyscreen.cpp:538 ../init_panel.cpp:28
 msgid " Waiting for the Klipper launch..."
 msgstr " À espera do lançamento do Klipper..."
 
@@ -50,19 +50,23 @@ msgstr "Aceleração (mm/s2)"
 msgid "Acceleration to Deceleration (mm/s2)"
 msgstr "Aceleração para Desaceleração (mm/s2)"
 
-#: ../bedmesh_panel.cpp:628
+#: ../bedmesh_panel.cpp:632
 msgid "Adjustment"
 msgstr "Rotação"
 
-#: ../bedmesh_panel.cpp:424
+#: ../bedmesh_panel.cpp:428
 msgid "Algorithm"
 msgstr "Algoritmo"
 
-#: ../prompt_panel.cpp:368
+#: ../prompt_panel.cpp:369
 msgid "Attention!"
 msgstr "Atenção!"
 
-#: ../bedmesh_panel.cpp:117 ../pid_panel.cpp:26
+#: ../sysinfo_panel.cpp:256
+msgid "Background"
+msgstr "Fundo"
+
+#: ../bedmesh_panel.cpp:121 ../pid_panel.cpp:32
 msgid "Bed"
 msgstr "Mesa"
 
@@ -74,16 +78,20 @@ msgstr "Malha da Mesa"
 msgid "Belts/Shake"
 msgstr "Correias/Vibração"
 
-#: ../inputshaper_panel.cpp:516
+#: ../inputshaper_panel.cpp:519
 #, c++-format
 msgid "Best shaper is {} @ {:.2f} Hz\n"
 msgstr "O melhor shaper é {} @ {:.2f} Hz\n"
 
-#: ../sysinfo_panel.cpp:167
+#: ../sysinfo_panel.cpp:322
+msgid "Blue"
+msgstr "Azul"
+
+#: ../sysinfo_panel.cpp:160
 msgid "Brightness"
 msgstr "Brilho"
 
-#: ../bedmesh_panel.cpp:47 ../inputshaper_panel.cpp:70
+#: ../bedmesh_panel.cpp:48 ../inputshaper_panel.cpp:71
 msgid "Calibrate"
 msgstr "Calibrar"
 
@@ -95,8 +103,8 @@ msgstr "Calibrar"
 msgid "Calibrate extruders"
 msgstr "Calibrar"
 
-#: ../bedmesh_panel.cpp:188 ../button_container.cpp:130 ../print_panel.cpp:135
-#: ../print_status_panel.cpp:67 ../switch_container.cpp:98
+#: ../bedmesh_panel.cpp:192 ../button_container.cpp:130 ../print_panel.cpp:138
+#: ../print_status_panel.cpp:69 ../switch_container.cpp:98
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -104,31 +112,31 @@ msgstr "Cancelar"
 msgid "Change WEB"
 msgstr "Alterar WEB"
 
-#: ../bedmesh_panel.cpp:46
+#: ../bedmesh_panel.cpp:47
 msgid "Clean"
 msgstr "Limpar"
 
-#: ../pid_panel.cpp:32
+#: ../pid_panel.cpp:38
 msgid "Clear nozzle"
 msgstr "Limpar nozzle"
 
-#: ../sysinfo_panel.cpp:253
+#: ../sysinfo_panel.cpp:246
 msgid "Clock"
 msgstr "Relógio"
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Clockwise"
 msgstr "Sentido horário"
 
-#: ../bedmesh_panel.cpp:557 ../prompt_panel.cpp:207 ../prompt_panel.cpp:393
+#: ../bedmesh_panel.cpp:561 ../prompt_panel.cpp:208 ../prompt_panel.cpp:394
 msgid "Close"
 msgstr "Fechar"
 
-#: ../bedmesh_panel.cpp:48
+#: ../bedmesh_panel.cpp:49
 msgid "Cold"
 msgstr "Frio"
 
-#: ../prompt_panel.cpp:183 ../prompt_panel.cpp:193
+#: ../prompt_panel.cpp:184 ../prompt_panel.cpp:194
 msgid "Configuration change detected"
 msgstr "Alteração de configuração detetada"
 
@@ -136,41 +144,41 @@ msgstr "Alteração de configuração detetada"
 msgid "Console"
 msgstr ""
 
-#: ../extruder_panel.cpp:44
+#: ../extruder_panel.cpp:50
 msgid "Cool down"
 msgstr "Arrefecer"
 
-#: ../print_panel.cpp:400 ../print_panel.cpp:409
+#: ../print_panel.cpp:403 ../print_panel.cpp:412
 msgid "Could not delete the file."
 msgstr "Não foi possível excluir o arquivo."
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Counterclockwise"
 msgstr "Sentido anti-horário"
 
-#: ../print_panel.cpp:33
+#: ../print_panel.cpp:34
 msgid "Delete"
 msgstr "Excluir"
 
-#: ../print_panel.cpp:381
+#: ../print_panel.cpp:384
 #, c++-format
 msgid "Delete file \"{}\"?"
 msgstr "Excluir o arquivo «{}»?"
 
-#: ../print_status_panel.cpp:68
+#: ../print_status_panel.cpp:70
 msgid "Do you want to cancel the print?"
 msgstr "Deseja cancelar a impressão?"
 
-#: ../nav.cpp:283
+#: ../nav.cpp:298
 msgid "Do you want to emergency stop?"
 msgstr "Deseja paragem de emergência?"
 
-#: ../print_status_panel.cpp:916
+#: ../print_status_panel.cpp:924
 #, c++-format
 msgid "ETA: {}"
 msgstr "ETA: {}"
 
-#: ../mini_print_status.cpp:59 ../mini_print_status.cpp:220
+#: ../mini_print_status.cpp:68 ../mini_print_status.cpp:237
 #, c++-format
 msgid ""
 "ETA: {}\n"
@@ -179,11 +187,11 @@ msgstr ""
 "ETA: {}\n"
 "Estado: {}"
 
-#: ../sysinfo_panel.cpp:220
+#: ../sysinfo_panel.cpp:213
 msgid "Emergency stop confirmation"
 msgstr "Confirmar paragem emerg."
 
-#: ../belts_calibration_panel.cpp:37
+#: ../belts_calibration_panel.cpp:38
 msgid "Excitate"
 msgstr "Excitar"
 
@@ -195,7 +203,7 @@ msgstr "Excluir"
 msgid "Exclude Object?"
 msgstr "Excluir objeto?"
 
-#: ../fan_panel.cpp:35
+#: ../fan_panel.cpp:36
 msgid "Ext"
 msgstr ""
 
@@ -203,19 +211,19 @@ msgstr ""
 msgid "Extrude"
 msgstr "Extrudir"
 
-#: ../bedmesh_panel.cpp:115 ../extruder_panel.cpp:28 ../pid_panel.cpp:24
+#: ../bedmesh_panel.cpp:119 ../extruder_panel.cpp:34 ../pid_panel.cpp:28
 msgid "Extruder"
 msgstr "Extrusor"
 
-#: ../extruder_panel.cpp:29
+#: ../extruder_panel.cpp:37
 msgid "Extruder temperature"
 msgstr "Temperatura do extrusor"
 
-#: ../extruder_panel.cpp:31
+#: ../extruder_panel.cpp:39
 msgid "Extrusion length"
 msgstr "Comprimento de extrusão"
 
-#: ../extruder_panel.cpp:33
+#: ../extruder_panel.cpp:41
 msgid "Extrusion speed (mm/s)"
 msgstr "Velocidade de extrusão (mm/s)"
 
@@ -223,11 +231,11 @@ msgstr "Velocidade de extrusão (mm/s)"
 msgid "Fans"
 msgstr "Ventoinhas"
 
-#: ../sysinfo_panel.cpp:263
+#: ../sysinfo_panel.cpp:265
 msgid "Filament colors"
 msgstr "Cores do filamento"
 
-#: ../main_panel.cpp:81 ../print_status_panel.cpp:63
+#: ../main_panel.cpp:81 ../print_status_panel.cpp:65
 #: ../printertune_panel.cpp:46
 msgid "Fine Tune"
 msgstr "Ajuste Fino"
@@ -248,19 +256,23 @@ msgstr "Fluxo+"
 msgid "Flow-"
 msgstr "Fluxo-"
 
-#: ../belts_calibration_panel.cpp:69
+#: ../belts_calibration_panel.cpp:71
 msgid "Frequency"
 msgstr "Frequência"
 
-#: ../inputshaper_panel.cpp:145
+#: ../inputshaper_panel.cpp:148
 msgid "Graph"
 msgstr "Gráfico"
+
+#: ../sysinfo_panel.cpp:322
+msgid "Green"
+msgstr "Verde"
 
 #: ../setting_panel.cpp:68
 msgid "Guppy Restart"
 msgstr "Reiniciar Guppy"
 
-#: ../prompt_panel.cpp:411
+#: ../prompt_panel.cpp:419
 msgid "Home"
 msgstr "Home"
 
@@ -268,7 +280,7 @@ msgstr "Home"
 msgid "Homing"
 msgstr "Home"
 
-#: ../fan_panel.cpp:33
+#: ../fan_panel.cpp:34
 msgid "Int"
 msgstr ""
 
@@ -276,19 +288,19 @@ msgstr ""
 msgid "Klipper Restart"
 msgstr "Reiniciar Klipper"
 
-#: ../print_status_panel.cpp:61 ../printertune_panel.cpp:48
+#: ../print_status_panel.cpp:63 ../printertune_panel.cpp:48
 msgid "Limits"
 msgstr "Limites"
 
-#: ../extruder_panel.cpp:40
+#: ../extruder_panel.cpp:46
 msgid "Load"
 msgstr "Carregar"
 
-#: ../pid_panel.cpp:33
+#: ../pid_panel.cpp:39
 msgid "Load Cell"
 msgstr "Célula de Carga"
 
-#: ../sysinfo_panel.cpp:194
+#: ../sysinfo_panel.cpp:187
 msgid "Log level"
 msgstr "Nível de Log"
 
@@ -301,15 +313,15 @@ msgstr "Macro"
 msgid "Max"
 msgstr "Máx"
 
-#: ../sysinfo_panel.cpp:274
+#: ../sysinfo_panel.cpp:276
 msgid "Max graph temperature"
 msgstr "Temp. máx. do gráfico"
 
-#: ../bedmesh_panel.cpp:557
+#: ../bedmesh_panel.cpp:561
 msgid "Measure again"
 msgstr "Medir novamente"
 
-#: ../bedmesh_panel.cpp:576
+#: ../bedmesh_panel.cpp:580
 msgid "Measuring bed screws…"
 msgstr "A medir os parafusos da mesa..."
 
@@ -325,7 +337,7 @@ msgstr "Motor desligado"
 msgid "Multiplier Step"
 msgstr "Passo Multiplicador"
 
-#: ../bedmesh_panel.cpp:626 ../spoolman_panel.cpp:140
+#: ../bedmesh_panel.cpp:630 ../spoolman_panel.cpp:140
 msgid "Name"
 msgstr "Nome"
 
@@ -333,19 +345,23 @@ msgstr "Nome"
 msgid "Native screen"
 msgstr "Ecrã nativo"
 
-#: ../sysinfo_panel.cpp:352
+#: ../sysinfo_panel.cpp:350
 msgid "Network"
 msgstr "Rede"
 
-#: ../bedmesh_panel.cpp:606 ../bedmesh_panel.cpp:609
+#: ../bedmesh_panel.cpp:610 ../bedmesh_panel.cpp:613
 msgid "No screw adjustment results."
 msgstr "Não há resultados do ajuste dos parafusos."
 
-#: ../bedmesh_panel.cpp:653
+#: ../bedmesh_panel.cpp:657
 msgid "No turn"
 msgstr "Não rodar"
 
-#: ../sysinfo_panel.cpp:241
+#: ../sysinfo_panel.cpp:373
+msgid "None"
+msgstr "Nenhum"
+
+#: ../sysinfo_panel.cpp:234
 msgid "Object exclusion confirmation"
 msgstr "Confirmar exclusão"
 
@@ -357,39 +373,51 @@ msgstr "Desligado"
 msgid "PA Reset"
 msgstr "Redefinir PA"
 
-#: ../pid_panel.cpp:31
+#: ../pid_panel.cpp:37
 msgid "PID Bed"
 msgstr "PID Mesa"
 
-#: ../pid_panel.cpp:30
+#: ../pid_panel.cpp:36
 msgid "PID Extruder"
 msgstr "PID Extrusor"
 
-#: ../print_status_panel.cpp:65
+#: ../print_status_panel.cpp:67
 msgid "Pause"
 msgstr "Pausar"
+
+#: ../sysinfo_panel.cpp:322
+msgid "Pink"
+msgstr "Rosa"
 
 #: ../setting_panel.cpp:69
 msgid "Power Off"
 msgstr "Desligar"
 
-#: ../print_panel.cpp:32
+#: ../print_panel.cpp:33
 msgid "Print"
 msgstr "Imprimir"
 
-#: ../print_panel.cpp:143
+#: ../print_panel.cpp:146
 msgid "Printing..."
 msgstr "A imprimir..."
 
-#: ../print_panel.cpp:139
+#: ../sysinfo_panel.cpp:322
+msgid "Purple"
+msgstr "Roxo"
+
+#: ../print_panel.cpp:142
 msgid "Queue"
 msgstr "Fila"
 
-#: ../bedmesh_panel.cpp:333 ../bedmesh_panel.cpp:352 ../bedmesh_panel.cpp:417
+#: ../bedmesh_panel.cpp:337 ../bedmesh_panel.cpp:356 ../bedmesh_panel.cpp:421
 msgid "Range"
 msgstr "Intervalo"
 
-#: ../bedmesh_panel.cpp:651
+#: ../sysinfo_panel.cpp:322
+msgid "Red"
+msgstr "Vermelho"
+
+#: ../bedmesh_panel.cpp:655
 msgid "Reference"
 msgstr "Referência"
 
@@ -413,7 +441,7 @@ msgstr ""
 "Restante\n"
 "Peso"
 
-#: ../extruder_panel.cpp:437
+#: ../extruder_panel.cpp:536
 msgid "Remove"
 msgstr "Remover"
 
@@ -427,11 +455,11 @@ msgstr "Redefinir"
 msgid "Restore Print"
 msgstr "Restaurar Impressão"
 
-#: ../print_status_panel.cpp:66
+#: ../print_status_panel.cpp:68
 msgid "Resume"
 msgstr "Retomar"
 
-#: ../print_status_panel.cpp:64 ../printertune_panel.cpp:49
+#: ../print_status_panel.cpp:66 ../printertune_panel.cpp:49
 msgid "Retract"
 msgstr "Retrair"
 
@@ -443,27 +471,27 @@ msgstr "Comprimento de Retração"
 msgid "Retract Speed"
 msgstr "Velocidade de Retração"
 
-#: ../bedmesh_panel.cpp:45 ../bedmesh_panel.cpp:185 ../inputshaper_panel.cpp:71
+#: ../bedmesh_panel.cpp:46 ../bedmesh_panel.cpp:189 ../inputshaper_panel.cpp:72
 msgid "Save"
 msgstr "Guardar"
 
-#: ../bedmesh_panel.cpp:179
+#: ../bedmesh_panel.cpp:183
 msgid "Saving the profile will restart the printer."
 msgstr "Guardar o perfil irá reiniciar a impressora."
 
-#: ../sysinfo_panel.cpp:139
+#: ../sysinfo_panel.cpp:132
 msgid "Screen off"
 msgstr "Ecrã desligado"
 
-#: ../bedmesh_panel.cpp:636
+#: ../bedmesh_panel.cpp:640
 msgid "Screw"
 msgstr "Parafuso"
 
-#: ../bedmesh_panel.cpp:139 ../bedmesh_panel.cpp:507
+#: ../bedmesh_panel.cpp:143 ../bedmesh_panel.cpp:511
 msgid "Screw adjustment"
 msgstr "Ajuste de parafusos"
 
-#: ../belts_calibration_panel.cpp:36
+#: ../belts_calibration_panel.cpp:37
 msgid "Shake Belts"
 msgstr "Vibrar Correias"
 
@@ -471,11 +499,11 @@ msgstr "Vibrar Correias"
 msgid "Show Archived"
 msgstr "Mostrar Arquivados"
 
-#: ../macros_panel.cpp:27
+#: ../macros_panel.cpp:28
 msgid "Show Hidden"
 msgstr "Mostrar Ocultos"
 
-#: ../print_panel.cpp:131
+#: ../print_panel.cpp:134
 msgid "Show task"
 msgstr "Mostrar tarefa"
 
@@ -495,7 +523,7 @@ msgstr "Velocidade-"
 msgid "Square Corner Velocity (mm/s)"
 msgstr "Velocidade do Canto Quadrado (mm/s)"
 
-#: ../fan_panel.cpp:37
+#: ../fan_panel.cpp:38
 msgid "Stop"
 msgstr "Parar"
 
@@ -503,11 +531,19 @@ msgstr "Parar"
 msgid "System"
 msgstr "Sistema"
 
+#: ../sysinfo_panel.cpp:318
+msgid "Theme"
+msgstr "Tema"
+
+#: ../sysinfo_panel.cpp:373
+msgid "Translucent"
+msgstr "Translúcido"
+
 #: ../homing_panel.cpp:32
 msgid "Travel distance (mm)"
 msgstr "Distância de viagem (mm)"
 
-#: ../extruder_panel.cpp:41
+#: ../extruder_panel.cpp:47
 msgid "Unload"
 msgstr "Descarregar"
 
@@ -523,7 +559,7 @@ msgstr "Velocidade de Retorno"
 msgid "Velocity (mm/s)"
 msgstr "Velocidade (mm/s)"
 
-#: ../pid_panel.cpp:29
+#: ../pid_panel.cpp:35
 msgid "Weight"
 msgstr "Peso"
 
@@ -538,17 +574,21 @@ msgstr ""
 "Tempo: {}\n"
 "Tamanho: {} MB"
 
-#: ../init_panel.cpp:29
+#: ../init_panel.cpp:30
 msgid "Welcome to Guppy Screen. Use the settings to add your printer."
 msgstr "Bem-vindo ao Guppy Screen. Adicione sua impressora nas configurações."
 
-#: ../inputshaper_panel.cpp:87
+#: ../inputshaper_panel.cpp:88
 msgid "X Frequency Response"
 msgstr "Resposta de Frequência X"
 
-#: ../inputshaper_panel.cpp:97
+#: ../inputshaper_panel.cpp:99
 msgid "Y Frequency Response"
 msgstr "Resposta de Frequência Y"
+
+#: ../sysinfo_panel.cpp:322
+msgid "Yellow"
+msgstr "Amarelo"
 
 #: ../finetune_panel.cpp:37
 msgid "Z Reset"
@@ -558,11 +598,15 @@ msgstr "Redefinir Z"
 msgid "d "
 msgstr "d "
 
+#: ../main_panel.cpp:566 ../main_panel.cpp:568
+msgid "display_name"
+msgstr ""
+
 #: ../utils.cpp:276
 msgid "h "
 msgstr "h "
 
-#: ../print_status_panel.cpp:411 ../print_status_panel.cpp:1009
+#: ../print_status_panel.cpp:419 ../print_status_panel.cpp:1017
 msgid "m"
 msgstr "m"
 
@@ -572,50 +616,22 @@ msgstr "min "
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:60 ../finetune_panel.cpp:61
 #: ../finetune_panel.cpp:175 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:89
-#: ../print_status_panel.cpp:90 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:451
-#: ../print_status_panel.cpp:565 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:784 ../print_status_panel.cpp:840
+#: ../print_status_panel.cpp:90 ../print_status_panel.cpp:91
+#: ../print_status_panel.cpp:92 ../print_status_panel.cpp:415
+#: ../print_status_panel.cpp:416 ../print_status_panel.cpp:459
+#: ../print_status_panel.cpp:573 ../print_status_panel.cpp:786
+#: ../print_status_panel.cpp:792 ../print_status_panel.cpp:848
 msgid "mm"
 msgstr "mm"
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:61 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:90
-#: ../print_status_panel.cpp:96 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:409
-#: ../print_status_panel.cpp:451 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:840 ../utils.cpp:281
+#: ../print_status_panel.cpp:90 ../print_status_panel.cpp:92
+#: ../print_status_panel.cpp:98 ../print_status_panel.cpp:415
+#: ../print_status_panel.cpp:416 ../print_status_panel.cpp:417
+#: ../print_status_panel.cpp:459 ../print_status_panel.cpp:786
+#: ../print_status_panel.cpp:848 ../utils.cpp:281
 msgid "s"
 msgstr "s"
-
-#: ../sysinfo_panel.cpp
-msgid "Theme"
-msgstr "Tema"
-
-#: ../sysinfo_panel.cpp
-msgid "Blue"
-msgstr "Azul"
-
-#: ../sysinfo_panel.cpp
-msgid "Red"
-msgstr "Vermelho"
-
-#: ../sysinfo_panel.cpp
-msgid "Green"
-msgstr "Verde"
-
-#: ../sysinfo_panel.cpp
-msgid "Purple"
-msgstr "Roxo"
-
-#: ../sysinfo_panel.cpp
-msgid "Pink"
-msgstr "Rosa"
-
-#: ../sysinfo_panel.cpp
-msgid "Yellow"
-msgstr "Amarelo"
 
 #~ msgid "External circulation"
 #~ msgstr "Circulação externa"
