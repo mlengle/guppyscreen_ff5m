@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: buildroot 2024.11.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 15:27+0100\n"
+"POT-Creation-Date: 2026-12-19 12:20+0100\n"
 "PO-Revision-Date: 2025-04-16 14:44+0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: ../print_panel.cpp:74
+#: ../print_panel.cpp:75
 msgid " A-Z"
 msgstr " A-Z"
 
-#: ../print_panel.cpp:73
+#: ../print_panel.cpp:74
 msgid " Changed"
 msgstr " 変更された"
 
-#: ../print_panel.cpp:72
+#: ../print_panel.cpp:73
 msgid " Refresh"
 msgstr " 更新"
 
-#: ../guppyscreen.cpp:108 ../guppyscreen.cpp:284 ../init_panel.cpp:27
+#: ../guppyscreen.cpp:123 ../guppyscreen.cpp:545 ../init_panel.cpp:28
 msgid " Waiting for the Klipper launch..."
 msgstr " Klipperの起動を待っています..."
 
@@ -50,23 +50,31 @@ msgstr "加速度 (mm/s²)"
 msgid "Acceleration to Deceleration (mm/s2)"
 msgstr "加速から減速まで (mm/s²)"
 
-#: ../bedmesh_panel.cpp:628
+#: ../bedmesh_panel.cpp:632
 msgid "Adjustment"
 msgstr "回転"
 
-#: ../bedmesh_panel.cpp:424
+#: ../bedmesh_panel.cpp:428
 msgid "Algorithm"
 msgstr "アルゴリズム"
 
-#: ../prompt_panel.cpp:368
+#: ../spoolman_panel.cpp:68
+msgid "Archived"
+msgstr "アーカイブ"
+
+#: ../prompt_panel.cpp:369
 msgid "Attention!"
 msgstr "注意！"
 
-#: ../bedmesh_panel.cpp:117 ../pid_panel.cpp:26
+#: ../sysinfo_panel.cpp:263
+msgid "Background"
+msgstr "背景"
+
+#: ../bedmesh_panel.cpp:121 ../pid_panel.cpp:32
 msgid "Bed"
 msgstr "ベッド"
 
-#: ../main_panel.cpp:82 ../printertune_panel.cpp:51
+#: ../main_panel.cpp:83 ../printertune_panel.cpp:51
 msgid "Bed Mesh"
 msgstr "ベッドメッシュ"
 
@@ -74,16 +82,20 @@ msgstr "ベッドメッシュ"
 msgid "Belts/Shake"
 msgstr "ベルト/シェイク"
 
-#: ../inputshaper_panel.cpp:516
+#: ../inputshaper_panel.cpp:519
 #, c++-format
 msgid "Best shaper is {} @ {:.2f} Hz\n"
 msgstr "最適なシェイパーは {} で、周波数は {:.2f} Hz\n"
+
+#: ../sysinfo_panel.cpp:329
+msgid "Blue"
+msgstr "青"
 
 #: ../sysinfo_panel.cpp:167
 msgid "Brightness"
 msgstr "明るさ"
 
-#: ../bedmesh_panel.cpp:47 ../inputshaper_panel.cpp:70
+#: ../bedmesh_panel.cpp:48 ../inputshaper_panel.cpp:71
 msgid "Calibrate"
 msgstr "校正する"
 
@@ -91,28 +103,28 @@ msgstr "校正する"
 msgid "Calibrate VFA"
 msgstr "校正する VFA"
 
+#: ../printertune_panel.cpp:63
+msgid "Calibrate docks"
+msgstr "ドック校正"
+
 #: ../printertune_panel.cpp:61
 msgid "Calibrate extruders"
 msgstr "校正する extruders"
 
-#: ../printertune_panel.cpp:55
-msgid "Calibrate docks"
-msgstr "ドック校正"
-
-#: ../bedmesh_panel.cpp:188 ../button_container.cpp:130 ../print_panel.cpp:135
-#: ../print_status_panel.cpp:67 ../switch_container.cpp:98
+#: ../bedmesh_panel.cpp:192 ../button_container.cpp:134 ../print_panel.cpp:140
+#: ../print_status_panel.cpp:71 ../switch_container.cpp:98
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: ../setting_panel.cpp:71
+#: ../setting_panel.cpp:73
 msgid "Change WEB"
 msgstr "WEBを変更"
 
-#: ../bedmesh_panel.cpp:46
+#: ../bedmesh_panel.cpp:47
 msgid "Clean"
 msgstr "クリーニング"
 
-#: ../pid_panel.cpp:32
+#: ../pid_panel.cpp:38
 msgid "Clear nozzle"
 msgstr "ノズルを清掃"
 
@@ -120,61 +132,61 @@ msgstr "ノズルを清掃"
 msgid "Clock"
 msgstr "時計"
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Clockwise"
 msgstr "時計回り"
 
-#: ../bedmesh_panel.cpp:557 ../prompt_panel.cpp:207 ../prompt_panel.cpp:393
+#: ../bedmesh_panel.cpp:561 ../prompt_panel.cpp:208 ../prompt_panel.cpp:394
 msgid "Close"
 msgstr "閉じる"
 
-#: ../bedmesh_panel.cpp:48
+#: ../bedmesh_panel.cpp:49
 msgid "Cold"
 msgstr "冷却"
 
-#: ../prompt_panel.cpp:183 ../prompt_panel.cpp:193
+#: ../prompt_panel.cpp:184 ../prompt_panel.cpp:194
 msgid "Configuration change detected"
 msgstr "設定変更が検出されました"
 
-#: ../setting_panel.cpp:74
+#: ../setting_panel.cpp:76
 msgid "Console"
 msgstr ""
 
-#: ../extruder_panel.cpp:44
+#: ../extruder_panel.cpp:50
 msgid "Cool down"
 msgstr "冷却する"
 
-#: ../print_panel.cpp:400 ../print_panel.cpp:409
+#: ../print_panel.cpp:405 ../print_panel.cpp:414
 msgid "Could not delete the file."
 msgstr "ファイルを削除できませんでした。"
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Counterclockwise"
 msgstr "反時計回り"
 
-#: ../print_panel.cpp:33
+#: ../print_panel.cpp:34
 msgid "Delete"
 msgstr "削除"
 
-#: ../print_panel.cpp:381
+#: ../print_panel.cpp:386
 #, c++-format
 msgid "Delete file \"{}\"?"
 msgstr "ファイル「{}」を削除しますか？"
 
-#: ../print_status_panel.cpp:68
+#: ../print_status_panel.cpp:72
 msgid "Do you want to cancel the print?"
 msgstr "印刷をキャンセルしますか？"
 
-#: ../nav.cpp:283
+#: ../nav.cpp:298
 msgid "Do you want to emergency stop?"
 msgstr "緊急停止しますか？"
 
-#: ../print_status_panel.cpp:916
+#: ../print_status_panel.cpp:931
 #, c++-format
 msgid "ETA: {}"
 msgstr "ETA: {}"
 
-#: ../mini_print_status.cpp:59 ../mini_print_status.cpp:220
+#: ../mini_print_status.cpp:68 ../mini_print_status.cpp:237
 #, c++-format
 msgid ""
 "ETA: {}\n"
@@ -187,7 +199,7 @@ msgstr ""
 msgid "Emergency stop confirmation"
 msgstr "緊急停止の確認"
 
-#: ../belts_calibration_panel.cpp:37
+#: ../belts_calibration_panel.cpp:38
 msgid "Excitate"
 msgstr "励起する"
 
@@ -199,44 +211,44 @@ msgstr "除外"
 msgid "Exclude Object?"
 msgstr "オブジェクトを除外しますか？"
 
-#: ../fan_panel.cpp:35
+#: ../fan_panel.cpp:36
 msgid "Ext"
 msgstr ""
 
-#: ../main_panel.cpp:77
+#: ../main_panel.cpp:78
 msgid "Extrude"
 msgstr "押出す"
 
-#: ../bedmesh_panel.cpp:115 ../extruder_panel.cpp:28 ../pid_panel.cpp:24
+#: ../bedmesh_panel.cpp:119 ../extruder_panel.cpp:34 ../pid_panel.cpp:28
 msgid "Extruder"
 msgstr "押出機"
 
-#: ../extruder_panel.cpp:29
+#: ../extruder_panel.cpp:37
 msgid "Extruder temperature"
 msgstr "押出機温度"
 
-#: ../extruder_panel.cpp:31
+#: ../extruder_panel.cpp:39
 msgid "Extrusion length"
 msgstr "押出長"
 
-#: ../extruder_panel.cpp:33
+#: ../extruder_panel.cpp:41
 msgid "Extrusion speed (mm/s)"
 msgstr "押し出し速度（mm/s）"
 
-#: ../main_panel.cpp:78
+#: ../main_panel.cpp:79
 msgid "Fans"
 msgstr "ファン"
 
-#: ../sysinfo_panel.cpp:263
+#: ../sysinfo_panel.cpp:272
 msgid "Filament colors"
 msgstr "フィラメントの色"
 
-#: ../main_panel.cpp:81 ../print_status_panel.cpp:63
+#: ../main_panel.cpp:82 ../print_status_panel.cpp:67
 #: ../printertune_panel.cpp:46
 msgid "Fine Tune"
 msgstr "微調整"
 
-#: ../setting_panel.cpp:61
+#: ../setting_panel.cpp:63
 msgid "Firmware Restart"
 msgstr "ファームウェア再起動"
 
@@ -252,43 +264,51 @@ msgstr "フロー+"
 msgid "Flow-"
 msgstr "フロー-"
 
-#: ../belts_calibration_panel.cpp:69
+#: ../belts_calibration_panel.cpp:71
 msgid "Frequency"
 msgstr "周波数"
 
-#: ../inputshaper_panel.cpp:145
+#: ../inputshaper_panel.cpp:148
 msgid "Graph"
 msgstr "グラフ"
 
-#: ../setting_panel.cpp:68
+#: ../sysinfo_panel.cpp:329
+msgid "Green"
+msgstr "緑"
+
+#: ../setting_panel.cpp:70
 msgid "Guppy Restart"
 msgstr "Guppy再起動"
 
-#: ../prompt_panel.cpp:411
+#: ../prompt_panel.cpp:419
 msgid "Home"
 msgstr "ホーム"
 
-#: ../main_panel.cpp:76
+#: ../main_panel.cpp:77
 msgid "Homing"
 msgstr "ホーム移動"
 
-#: ../fan_panel.cpp:33
+#: ../fan_panel.cpp:34
 msgid "Int"
 msgstr ""
 
-#: ../setting_panel.cpp:60
+#: ../setting_panel.cpp:62
 msgid "Klipper Restart"
 msgstr "Klipper再起動"
 
-#: ../print_status_panel.cpp:61 ../printertune_panel.cpp:48
+#: ../sysinfo_panel.cpp:352
+msgid "LED brightness"
+msgstr "LEDの明るさ"
+
+#: ../print_status_panel.cpp:65 ../printertune_panel.cpp:48
 msgid "Limits"
 msgstr "リミット"
 
-#: ../extruder_panel.cpp:40
+#: ../extruder_panel.cpp:46
 msgid "Load"
 msgstr "ロード"
 
-#: ../pid_panel.cpp:33
+#: ../pid_panel.cpp:39
 msgid "Load Cell"
 msgstr "ロードセル"
 
@@ -296,24 +316,24 @@ msgstr "ロードセル"
 msgid "Log level"
 msgstr "ログレベル"
 
-#: ../setting_panel.cpp:73
+#: ../setting_panel.cpp:75
 #, fuzzy
 msgid "Macros"
 msgstr "マクロ"
 
-#: ../fan_panel.cpp:148 ../led_panel.cpp:78
+#: ../fan_panel.cpp:148 ../led_panel.cpp:84
 msgid "Max"
 msgstr "最大"
 
-#: ../sysinfo_panel.cpp:274
+#: ../sysinfo_panel.cpp:283
 msgid "Max graph temperature"
 msgstr "グラフ最高温度"
 
-#: ../bedmesh_panel.cpp:557
+#: ../bedmesh_panel.cpp:561
 msgid "Measure again"
 msgstr "再測定"
 
-#: ../bedmesh_panel.cpp:576
+#: ../bedmesh_panel.cpp:580
 msgid "Measuring bed screws…"
 msgstr "ベッドのねじ位置を測定中..."
 
@@ -329,31 +349,35 @@ msgstr "モーターオフ"
 msgid "Multiplier Step"
 msgstr "乗数ステップ"
 
-#: ../bedmesh_panel.cpp:626 ../spoolman_panel.cpp:140
+#: ../bedmesh_panel.cpp:630 ../spoolman_panel.cpp:337
 msgid "Name"
 msgstr "名前"
 
-#: ../setting_panel.cpp:70
+#: ../setting_panel.cpp:72
 msgid "Native screen"
 msgstr "ネイティブスクリーン"
 
-#: ../sysinfo_panel.cpp:352
+#: ../sysinfo_panel.cpp:386
 msgid "Network"
 msgstr "ネットワーク"
 
-#: ../bedmesh_panel.cpp:606 ../bedmesh_panel.cpp:609
+#: ../bedmesh_panel.cpp:610 ../bedmesh_panel.cpp:613
 msgid "No screw adjustment results."
 msgstr "ねじ調整の結果がありません。"
 
-#: ../bedmesh_panel.cpp:653
+#: ../bedmesh_panel.cpp:657
 msgid "No turn"
 msgstr "回さない"
+
+#: ../sysinfo_panel.cpp:445
+msgid "None"
+msgstr "なし"
 
 #: ../sysinfo_panel.cpp:241
 msgid "Object exclusion confirmation"
 msgstr "オブジェクト除外の確認"
 
-#: ../fan_panel.cpp:147 ../led_panel.cpp:77
+#: ../fan_panel.cpp:147 ../led_panel.cpp:83
 msgid "Off"
 msgstr "オフ"
 
@@ -361,47 +385,59 @@ msgstr "オフ"
 msgid "PA Reset"
 msgstr "PAリセット"
 
-#: ../pid_panel.cpp:31
+#: ../pid_panel.cpp:37
 msgid "PID Bed"
 msgstr "PIDベッド"
 
-#: ../pid_panel.cpp:30
+#: ../pid_panel.cpp:36
 msgid "PID Extruder"
 msgstr "PID押出機"
 
-#: ../print_status_panel.cpp:65
+#: ../print_status_panel.cpp:69
 msgid "Pause"
 msgstr "一時停止"
 
-#: ../setting_panel.cpp:69
+#: ../sysinfo_panel.cpp:329
+msgid "Pink"
+msgstr "ピンク"
+
+#: ../setting_panel.cpp:71
 msgid "Power Off"
 msgstr "電源オフ"
 
-#: ../print_panel.cpp:32
+#: ../print_panel.cpp:33
 msgid "Print"
 msgstr "印刷"
 
-#: ../print_panel.cpp:143
+#: ../print_panel.cpp:148
 msgid "Printing..."
 msgstr "印刷中..."
 
-#: ../print_panel.cpp:139
+#: ../sysinfo_panel.cpp:329
+msgid "Purple"
+msgstr "紫"
+
+#: ../print_panel.cpp:144
 msgid "Queue"
 msgstr "キュー"
 
-#: ../bedmesh_panel.cpp:333 ../bedmesh_panel.cpp:352 ../bedmesh_panel.cpp:417
+#: ../sysinfo_panel.cpp:340
+msgid "Quick LED control"
+msgstr "LED簡易操作"
+
+#: ../bedmesh_panel.cpp:337 ../bedmesh_panel.cpp:356 ../bedmesh_panel.cpp:421
 msgid "Range"
 msgstr "レンジ"
 
-#: ../bedmesh_panel.cpp:651
+#: ../sysinfo_panel.cpp:329
+msgid "Red"
+msgstr "赤"
+
+#: ../bedmesh_panel.cpp:655
 msgid "Reference"
 msgstr "基準"
 
-#: ../spoolman_panel.cpp:22
-msgid "Refresh"
-msgstr "更新"
-
-#: ../spoolman_panel.cpp:143
+#: ../spoolman_panel.cpp:340
 msgid ""
 "Remain\n"
 "Length"
@@ -409,7 +445,7 @@ msgstr ""
 "残り\n"
 "長さ"
 
-#: ../spoolman_panel.cpp:142
+#: ../spoolman_panel.cpp:339
 msgid ""
 "Remain\n"
 "Weight"
@@ -417,7 +453,7 @@ msgstr ""
 "残り\n"
 "重量"
 
-#: ../extruder_panel.cpp:437
+#: ../extruder_panel.cpp:541
 msgid "Remove"
 msgstr "取り外す"
 
@@ -427,15 +463,15 @@ msgstr "取り外す"
 msgid "Reset"
 msgstr "リセット"
 
-#: ../setting_panel.cpp:72
+#: ../setting_panel.cpp:74
 msgid "Restore Print"
 msgstr "印刷を復元"
 
-#: ../print_status_panel.cpp:66
+#: ../print_status_panel.cpp:70
 msgid "Resume"
 msgstr "再開"
 
-#: ../print_status_panel.cpp:64 ../printertune_panel.cpp:49
+#: ../print_status_panel.cpp:68 ../printertune_panel.cpp:49
 msgid "Retract"
 msgstr "リトラクト"
 
@@ -447,11 +483,11 @@ msgstr "リトラクション長"
 msgid "Retract Speed"
 msgstr "リトラクション速度"
 
-#: ../bedmesh_panel.cpp:45 ../bedmesh_panel.cpp:185 ../inputshaper_panel.cpp:71
+#: ../bedmesh_panel.cpp:46 ../bedmesh_panel.cpp:189 ../inputshaper_panel.cpp:72
 msgid "Save"
 msgstr "保存"
 
-#: ../bedmesh_panel.cpp:179
+#: ../bedmesh_panel.cpp:183
 msgid "Saving the profile will restart the printer."
 msgstr "プロファイルを保存するとプリンターが再起動します。"
 
@@ -459,27 +495,23 @@ msgstr "プロファイルを保存するとプリンターが再起動します
 msgid "Screen off"
 msgstr "画面オフ"
 
-#: ../bedmesh_panel.cpp:636
+#: ../bedmesh_panel.cpp:640
 msgid "Screw"
 msgstr "ねじ"
 
-#: ../bedmesh_panel.cpp:139 ../bedmesh_panel.cpp:507
+#: ../bedmesh_panel.cpp:143 ../bedmesh_panel.cpp:511
 msgid "Screw adjustment"
 msgstr "ネジ調整"
 
-#: ../belts_calibration_panel.cpp:36
+#: ../belts_calibration_panel.cpp:37
 msgid "Shake Belts"
 msgstr "ベルトを振る"
 
-#: ../spoolman_panel.cpp:62
-msgid "Archived"
-msgstr "アーカイブ"
-
-#: ../macros_panel.cpp:27
+#: ../macros_panel.cpp:28
 msgid "Show Hidden"
 msgstr "非表示を表示"
 
-#: ../print_panel.cpp:131
+#: ../print_panel.cpp:136
 msgid "Show task"
 msgstr "タスクを表示"
 
@@ -499,19 +531,27 @@ msgstr "速度－"
 msgid "Square Corner Velocity (mm/s)"
 msgstr "直角コーナー速度 (mm/s)"
 
-#: ../fan_panel.cpp:37
+#: ../fan_panel.cpp:38
 msgid "Stop"
 msgstr "停止"
 
-#: ../setting_panel.cpp:63 ../setting_panel.cpp:65
+#: ../setting_panel.cpp:65 ../setting_panel.cpp:67
 msgid "System"
 msgstr "システム"
+
+#: ../sysinfo_panel.cpp:325
+msgid "Theme"
+msgstr "テーマ"
+
+#: ../sysinfo_panel.cpp:445
+msgid "Translucent"
+msgstr "半透明"
 
 #: ../homing_panel.cpp:32
 msgid "Travel distance (mm)"
 msgstr "移動距離 (mm)"
 
-#: ../extruder_panel.cpp:41
+#: ../extruder_panel.cpp:47
 msgid "Unload"
 msgstr "アンロード"
 
@@ -527,7 +567,7 @@ msgstr "リトラクション速度の解除"
 msgid "Velocity (mm/s)"
 msgstr "速度 (mm/s)"
 
-#: ../pid_panel.cpp:29
+#: ../pid_panel.cpp:35
 msgid "Weight"
 msgstr "重量"
 
@@ -542,84 +582,70 @@ msgstr ""
 "時間: {}\n"
 "サイズ: {} MB"
 
-#: ../init_panel.cpp:29
+#: ../init_panel.cpp:30
 msgid "Welcome to Guppy Screen. Use the settings to add your printer."
 msgstr "Guppy Screen へようこそ。設定でプリンターを追加してください。"
 
-#: ../inputshaper_panel.cpp:87
+#: ../inputshaper_panel.cpp:88
 msgid "X Frequency Response"
 msgstr "X軸周波数応答"
 
-#: ../inputshaper_panel.cpp:97
+#: ../inputshaper_panel.cpp:99
 msgid "Y Frequency Response"
 msgstr "Y軸周波数応答"
+
+#: ../sysinfo_panel.cpp:329
+msgid "Yellow"
+msgstr "黄"
 
 #: ../finetune_panel.cpp:37
 msgid "Z Reset"
 msgstr "Zリセット"
 
-#: ../utils.cpp:273
+#: ../utils.cpp:275
 msgid "d "
 msgstr "d "
 
-#: ../utils.cpp:276
+#: ../main_panel.cpp:589 ../main_panel.cpp:591
+msgid "display_name"
+msgstr ""
+
+#: ../utils.cpp:278
 msgid "h "
 msgstr "h "
 
-#: ../print_status_panel.cpp:411 ../print_status_panel.cpp:1009
+#: ../print_status_panel.cpp:421 ../print_status_panel.cpp:1029
 msgid "m"
 msgstr "m"
 
-#: ../utils.cpp:279
+#: ../utils.cpp:281
 msgid "min "
 msgstr "min "
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:60 ../finetune_panel.cpp:61
 #: ../finetune_panel.cpp:175 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:89
-#: ../print_status_panel.cpp:90 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:451
-#: ../print_status_panel.cpp:565 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:784 ../print_status_panel.cpp:840
+#: ../print_status_panel.cpp:92 ../print_status_panel.cpp:93
+#: ../print_status_panel.cpp:94 ../print_status_panel.cpp:417
+#: ../print_status_panel.cpp:418 ../print_status_panel.cpp:463
+#: ../print_status_panel.cpp:577 ../print_status_panel.cpp:793
+#: ../print_status_panel.cpp:799 ../print_status_panel.cpp:855
 msgid "mm"
 msgstr "mm"
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:61 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:90
-#: ../print_status_panel.cpp:96 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:409
-#: ../print_status_panel.cpp:451 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:840 ../utils.cpp:281
+#: ../print_status_panel.cpp:92 ../print_status_panel.cpp:94
+#: ../print_status_panel.cpp:100 ../print_status_panel.cpp:417
+#: ../print_status_panel.cpp:418 ../print_status_panel.cpp:419
+#: ../print_status_panel.cpp:463 ../print_status_panel.cpp:793
+#: ../print_status_panel.cpp:855 ../utils.cpp:283
 msgid "s"
 msgstr "s"
 
-#: ../sysinfo_panel.cpp
-msgid "Theme"
-msgstr "テーマ"
+#~ msgid "Refresh"
+#~ msgstr "更新"
 
-#: ../sysinfo_panel.cpp
-msgid "Blue"
-msgstr "青"
-
-#: ../sysinfo_panel.cpp
-msgid "Red"
-msgstr "赤"
-
-#: ../sysinfo_panel.cpp
-msgid "Green"
-msgstr "緑"
-
-#: ../sysinfo_panel.cpp
-msgid "Purple"
-msgstr "紫"
-
-#: ../sysinfo_panel.cpp
-msgid "Pink"
-msgstr "ピンク"
-
-#: ../sysinfo_panel.cpp
-msgid "Yellow"
-msgstr "黄"
+#~ msgid "Show Archived"
+#~ msgstr "アーカイブを表示"
 
 #~ msgid "External circulation"
 #~ msgstr "外部循環"
@@ -644,11 +670,3 @@ msgstr "黄"
 
 #~ msgid "Status"
 #~ msgstr "状態"
-
-#: ../sysinfo_panel.cpp
-msgid "Quick LED control"
-msgstr "LED簡易操作"
-
-#: ../sysinfo_panel.cpp
-msgid "LED brightness"
-msgstr "LEDの明るさ"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: buildroot 2024.11.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 15:27+0100\n"
+"POT-Creation-Date: 2026-12-19 12:20+0100\n"
 "PO-Revision-Date: 2025-04-16 14:44+0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,19 +17,19 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../print_panel.cpp:74
+#: ../print_panel.cpp:75
 msgid " A-Z"
 msgstr " A-Z"
 
-#: ../print_panel.cpp:73
+#: ../print_panel.cpp:74
 msgid " Changed"
 msgstr " Değiştirildi"
 
-#: ../print_panel.cpp:72
+#: ../print_panel.cpp:73
 msgid " Refresh"
 msgstr " Yenile"
 
-#: ../guppyscreen.cpp:108 ../guppyscreen.cpp:284 ../init_panel.cpp:27
+#: ../guppyscreen.cpp:123 ../guppyscreen.cpp:545 ../init_panel.cpp:28
 msgid " Waiting for the Klipper launch..."
 msgstr " Klipper başlatılması bekleniyor..."
 
@@ -50,23 +50,31 @@ msgstr "İvme (mm/s²)"
 msgid "Acceleration to Deceleration (mm/s2)"
 msgstr "İvmelenmeden Yavaşlamaya (mm/s²)"
 
-#: ../bedmesh_panel.cpp:628
+#: ../bedmesh_panel.cpp:632
 msgid "Adjustment"
 msgstr "Dönüş"
 
-#: ../bedmesh_panel.cpp:424
+#: ../bedmesh_panel.cpp:428
 msgid "Algorithm"
 msgstr "Algoritma"
 
-#: ../prompt_panel.cpp:368
+#: ../spoolman_panel.cpp:68
+msgid "Archived"
+msgstr "Arşiv"
+
+#: ../prompt_panel.cpp:369
 msgid "Attention!"
 msgstr "Dikkat!"
 
-#: ../bedmesh_panel.cpp:117 ../pid_panel.cpp:26
+#: ../sysinfo_panel.cpp:263
+msgid "Background"
+msgstr "Arka plan"
+
+#: ../bedmesh_panel.cpp:121 ../pid_panel.cpp:32
 msgid "Bed"
 msgstr "Tabla"
 
-#: ../main_panel.cpp:82 ../printertune_panel.cpp:51
+#: ../main_panel.cpp:83 ../printertune_panel.cpp:51
 msgid "Bed Mesh"
 msgstr "Tabla Mesh"
 
@@ -74,16 +82,20 @@ msgstr "Tabla Mesh"
 msgid "Belts/Shake"
 msgstr "Kayışlar/Titreşim"
 
-#: ../inputshaper_panel.cpp:516
+#: ../inputshaper_panel.cpp:519
 #, c++-format
 msgid "Best shaper is {} @ {:.2f} Hz\n"
 msgstr "En iyi şekillendirici {} @ {:.2f} Hz\n"
+
+#: ../sysinfo_panel.cpp:329
+msgid "Blue"
+msgstr "Mavi"
 
 #: ../sysinfo_panel.cpp:167
 msgid "Brightness"
 msgstr "Parlaklık"
 
-#: ../bedmesh_panel.cpp:47 ../inputshaper_panel.cpp:70
+#: ../bedmesh_panel.cpp:48 ../inputshaper_panel.cpp:71
 msgid "Calibrate"
 msgstr "Kalibre Et"
 
@@ -91,28 +103,28 @@ msgstr "Kalibre Et"
 msgid "Calibrate VFA"
 msgstr "Kalibre VFA"
 
+#: ../printertune_panel.cpp:63
+msgid "Calibrate docks"
+msgstr "Yuva kalibrasyonu"
+
 #: ../printertune_panel.cpp:61
 msgid "Calibrate extruders"
 msgstr "Kalibre extruders"
 
-#: ../printertune_panel.cpp:55
-msgid "Calibrate docks"
-msgstr "Yuva kalibrasyonu"
-
-#: ../bedmesh_panel.cpp:188 ../button_container.cpp:130 ../print_panel.cpp:135
-#: ../print_status_panel.cpp:67 ../switch_container.cpp:98
+#: ../bedmesh_panel.cpp:192 ../button_container.cpp:134 ../print_panel.cpp:140
+#: ../print_status_panel.cpp:71 ../switch_container.cpp:98
 msgid "Cancel"
 msgstr "İptal"
 
-#: ../setting_panel.cpp:71
+#: ../setting_panel.cpp:73
 msgid "Change WEB"
 msgstr "WEB'i Değiştir"
 
-#: ../bedmesh_panel.cpp:46
+#: ../bedmesh_panel.cpp:47
 msgid "Clean"
 msgstr "Temizle"
 
-#: ../pid_panel.cpp:32
+#: ../pid_panel.cpp:38
 msgid "Clear nozzle"
 msgstr "Nozulu Temizle"
 
@@ -120,61 +132,61 @@ msgstr "Nozulu Temizle"
 msgid "Clock"
 msgstr "Saat"
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Clockwise"
 msgstr "Saat yönünde"
 
-#: ../bedmesh_panel.cpp:557 ../prompt_panel.cpp:207 ../prompt_panel.cpp:393
+#: ../bedmesh_panel.cpp:561 ../prompt_panel.cpp:208 ../prompt_panel.cpp:394
 msgid "Close"
 msgstr "Kapat"
 
-#: ../bedmesh_panel.cpp:48
+#: ../bedmesh_panel.cpp:49
 msgid "Cold"
 msgstr "Soğuk"
 
-#: ../prompt_panel.cpp:183 ../prompt_panel.cpp:193
+#: ../prompt_panel.cpp:184 ../prompt_panel.cpp:194
 msgid "Configuration change detected"
 msgstr "Yapılandırma değişikliği algılandı"
 
-#: ../setting_panel.cpp:74
+#: ../setting_panel.cpp:76
 msgid "Console"
 msgstr ""
 
-#: ../extruder_panel.cpp:44
+#: ../extruder_panel.cpp:50
 msgid "Cool down"
 msgstr "Soğut"
 
-#: ../print_panel.cpp:400 ../print_panel.cpp:409
+#: ../print_panel.cpp:405 ../print_panel.cpp:414
 msgid "Could not delete the file."
 msgstr "Dosya silinemedi."
 
-#: ../bedmesh_panel.cpp:657
+#: ../bedmesh_panel.cpp:661
 msgid "Counterclockwise"
 msgstr "Saat yönünün tersine"
 
-#: ../print_panel.cpp:33
+#: ../print_panel.cpp:34
 msgid "Delete"
 msgstr "Sil"
 
-#: ../print_panel.cpp:381
+#: ../print_panel.cpp:386
 #, c++-format
 msgid "Delete file \"{}\"?"
 msgstr "«{}» dosyası silinsin mi?"
 
-#: ../print_status_panel.cpp:68
+#: ../print_status_panel.cpp:72
 msgid "Do you want to cancel the print?"
 msgstr "Yazdırmayı iptal etmek istiyor musunuz?"
 
-#: ../nav.cpp:283
+#: ../nav.cpp:298
 msgid "Do you want to emergency stop?"
 msgstr "Acil durdurma yapmak istiyor musunuz?"
 
-#: ../print_status_panel.cpp:916
+#: ../print_status_panel.cpp:931
 #, c++-format
 msgid "ETA: {}"
 msgstr "Tah. Süre: {}"
 
-#: ../mini_print_status.cpp:59 ../mini_print_status.cpp:220
+#: ../mini_print_status.cpp:68 ../mini_print_status.cpp:237
 #, c++-format
 msgid ""
 "ETA: {}\n"
@@ -187,7 +199,7 @@ msgstr ""
 msgid "Emergency stop confirmation"
 msgstr "Acil durdurma onayı"
 
-#: ../belts_calibration_panel.cpp:37
+#: ../belts_calibration_panel.cpp:38
 msgid "Excitate"
 msgstr "Uyar"
 
@@ -199,44 +211,44 @@ msgstr "Hariç tut"
 msgid "Exclude Object?"
 msgstr "Nesne hariç tutulsun mu?"
 
-#: ../fan_panel.cpp:35
+#: ../fan_panel.cpp:36
 msgid "Ext"
 msgstr ""
 
-#: ../main_panel.cpp:77
+#: ../main_panel.cpp:78
 msgid "Extrude"
 msgstr "Ekstrüde Et"
 
-#: ../bedmesh_panel.cpp:115 ../extruder_panel.cpp:28 ../pid_panel.cpp:24
+#: ../bedmesh_panel.cpp:119 ../extruder_panel.cpp:34 ../pid_panel.cpp:28
 msgid "Extruder"
 msgstr "Ekstrüder"
 
-#: ../extruder_panel.cpp:29
+#: ../extruder_panel.cpp:37
 msgid "Extruder temperature"
 msgstr "Ekstrüder Sıcaklığı"
 
-#: ../extruder_panel.cpp:31
+#: ../extruder_panel.cpp:39
 msgid "Extrusion length"
 msgstr "Ekstrüzyon Uzunluğu"
 
-#: ../extruder_panel.cpp:33
+#: ../extruder_panel.cpp:41
 msgid "Extrusion speed (mm/s)"
 msgstr "Ekstrüzyon Hızı (mm/s)"
 
-#: ../main_panel.cpp:78
+#: ../main_panel.cpp:79
 msgid "Fans"
 msgstr "Fanlar"
 
-#: ../sysinfo_panel.cpp:263
+#: ../sysinfo_panel.cpp:272
 msgid "Filament colors"
 msgstr "Filament renkleri"
 
-#: ../main_panel.cpp:81 ../print_status_panel.cpp:63
+#: ../main_panel.cpp:82 ../print_status_panel.cpp:67
 #: ../printertune_panel.cpp:46
 msgid "Fine Tune"
 msgstr "İnce Ayarlar"
 
-#: ../setting_panel.cpp:61
+#: ../setting_panel.cpp:63
 msgid "Firmware Restart"
 msgstr "Firmayı Yeniden Başlat"
 
@@ -252,43 +264,51 @@ msgstr "Akış+"
 msgid "Flow-"
 msgstr "Akış-"
 
-#: ../belts_calibration_panel.cpp:69
+#: ../belts_calibration_panel.cpp:71
 msgid "Frequency"
 msgstr "Frekans"
 
-#: ../inputshaper_panel.cpp:145
+#: ../inputshaper_panel.cpp:148
 msgid "Graph"
 msgstr "Grafik"
 
-#: ../setting_panel.cpp:68
+#: ../sysinfo_panel.cpp:329
+msgid "Green"
+msgstr "Yeşil"
+
+#: ../setting_panel.cpp:70
 msgid "Guppy Restart"
 msgstr "Guppy'yi Yeniden Başlat"
 
-#: ../prompt_panel.cpp:411
+#: ../prompt_panel.cpp:419
 msgid "Home"
 msgstr "Sıfıra Git"
 
-#: ../main_panel.cpp:76
+#: ../main_panel.cpp:77
 msgid "Homing"
 msgstr "Sıfıra Gitme"
 
-#: ../fan_panel.cpp:33
+#: ../fan_panel.cpp:34
 msgid "Int"
 msgstr ""
 
-#: ../setting_panel.cpp:60
+#: ../setting_panel.cpp:62
 msgid "Klipper Restart"
 msgstr "Klipper'ı Yeniden Başlat"
 
-#: ../print_status_panel.cpp:61 ../printertune_panel.cpp:48
+#: ../sysinfo_panel.cpp:352
+msgid "LED brightness"
+msgstr "LED parlaklığı"
+
+#: ../print_status_panel.cpp:65 ../printertune_panel.cpp:48
 msgid "Limits"
 msgstr "Limitler"
 
-#: ../extruder_panel.cpp:40
+#: ../extruder_panel.cpp:46
 msgid "Load"
 msgstr "Yükle"
 
-#: ../pid_panel.cpp:33
+#: ../pid_panel.cpp:39
 msgid "Load Cell"
 msgstr "Yük Hücresi"
 
@@ -296,24 +316,24 @@ msgstr "Yük Hücresi"
 msgid "Log level"
 msgstr "Log Seviyesi"
 
-#: ../setting_panel.cpp:73
+#: ../setting_panel.cpp:75
 #, fuzzy
 msgid "Macros"
 msgstr "Makro"
 
-#: ../fan_panel.cpp:148 ../led_panel.cpp:78
+#: ../fan_panel.cpp:148 ../led_panel.cpp:84
 msgid "Max"
 msgstr "Maks"
 
-#: ../sysinfo_panel.cpp:274
+#: ../sysinfo_panel.cpp:283
 msgid "Max graph temperature"
 msgstr "Grafik maks. sıcaklığı"
 
-#: ../bedmesh_panel.cpp:557
+#: ../bedmesh_panel.cpp:561
 msgid "Measure again"
 msgstr "Yeniden ölç"
 
-#: ../bedmesh_panel.cpp:576
+#: ../bedmesh_panel.cpp:580
 msgid "Measuring bed screws…"
 msgstr "Tabla vidaları ölçülüyor..."
 
@@ -329,31 +349,35 @@ msgstr "Motorları Kapat"
 msgid "Multiplier Step"
 msgstr "Çarpan Adımı"
 
-#: ../bedmesh_panel.cpp:626 ../spoolman_panel.cpp:140
+#: ../bedmesh_panel.cpp:630 ../spoolman_panel.cpp:337
 msgid "Name"
 msgstr "İsim"
 
-#: ../setting_panel.cpp:70
+#: ../setting_panel.cpp:72
 msgid "Native screen"
 msgstr "Yerel Ekran"
 
-#: ../sysinfo_panel.cpp:352
+#: ../sysinfo_panel.cpp:386
 msgid "Network"
 msgstr "Ağ"
 
-#: ../bedmesh_panel.cpp:606 ../bedmesh_panel.cpp:609
+#: ../bedmesh_panel.cpp:610 ../bedmesh_panel.cpp:613
 msgid "No screw adjustment results."
 msgstr "Vida ayarı sonucu yok."
 
-#: ../bedmesh_panel.cpp:653
+#: ../bedmesh_panel.cpp:657
 msgid "No turn"
 msgstr "Çevirmeyin"
+
+#: ../sysinfo_panel.cpp:445
+msgid "None"
+msgstr "Yok"
 
 #: ../sysinfo_panel.cpp:241
 msgid "Object exclusion confirmation"
 msgstr "Nesne hariç tutma onayı"
 
-#: ../fan_panel.cpp:147 ../led_panel.cpp:77
+#: ../fan_panel.cpp:147 ../led_panel.cpp:83
 msgid "Off"
 msgstr "Kapalı"
 
@@ -361,47 +385,59 @@ msgstr "Kapalı"
 msgid "PA Reset"
 msgstr "PA'yı Sıfırla"
 
-#: ../pid_panel.cpp:31
+#: ../pid_panel.cpp:37
 msgid "PID Bed"
 msgstr "PID Tabla"
 
-#: ../pid_panel.cpp:30
+#: ../pid_panel.cpp:36
 msgid "PID Extruder"
 msgstr "PID Ekstrüder"
 
-#: ../print_status_panel.cpp:65
+#: ../print_status_panel.cpp:69
 msgid "Pause"
 msgstr "Duraklat"
 
-#: ../setting_panel.cpp:69
+#: ../sysinfo_panel.cpp:329
+msgid "Pink"
+msgstr "Pembe"
+
+#: ../setting_panel.cpp:71
 msgid "Power Off"
 msgstr "Gücü Kapat"
 
-#: ../print_panel.cpp:32
+#: ../print_panel.cpp:33
 msgid "Print"
 msgstr "Yazdır"
 
-#: ../print_panel.cpp:143
+#: ../print_panel.cpp:148
 msgid "Printing..."
 msgstr "Yazdırılıyor..."
 
-#: ../print_panel.cpp:139
+#: ../sysinfo_panel.cpp:329
+msgid "Purple"
+msgstr "Mor"
+
+#: ../print_panel.cpp:144
 msgid "Queue"
 msgstr "Kuyruk"
 
-#: ../bedmesh_panel.cpp:333 ../bedmesh_panel.cpp:352 ../bedmesh_panel.cpp:417
+#: ../sysinfo_panel.cpp:340
+msgid "Quick LED control"
+msgstr "Hızlı LED kontrolü"
+
+#: ../bedmesh_panel.cpp:337 ../bedmesh_panel.cpp:356 ../bedmesh_panel.cpp:421
 msgid "Range"
 msgstr "Aralık"
 
-#: ../bedmesh_panel.cpp:651
+#: ../sysinfo_panel.cpp:329
+msgid "Red"
+msgstr "Kırmızı"
+
+#: ../bedmesh_panel.cpp:655
 msgid "Reference"
 msgstr "Referans"
 
-#: ../spoolman_panel.cpp:22
-msgid "Refresh"
-msgstr "Yenile"
-
-#: ../spoolman_panel.cpp:143
+#: ../spoolman_panel.cpp:340
 msgid ""
 "Remain\n"
 "Length"
@@ -409,7 +445,7 @@ msgstr ""
 "Kalan\n"
 "Uzunluk"
 
-#: ../spoolman_panel.cpp:142
+#: ../spoolman_panel.cpp:339
 msgid ""
 "Remain\n"
 "Weight"
@@ -417,7 +453,7 @@ msgstr ""
 "Kalan\n"
 "Ağırlık"
 
-#: ../extruder_panel.cpp:437
+#: ../extruder_panel.cpp:541
 msgid "Remove"
 msgstr "Çıkar"
 
@@ -427,15 +463,15 @@ msgstr "Çıkar"
 msgid "Reset"
 msgstr "Sıfırla"
 
-#: ../setting_panel.cpp:72
+#: ../setting_panel.cpp:74
 msgid "Restore Print"
 msgstr "Yazdırmayı Sürdür"
 
-#: ../print_status_panel.cpp:66
+#: ../print_status_panel.cpp:70
 msgid "Resume"
 msgstr "Devam Et"
 
-#: ../print_status_panel.cpp:64 ../printertune_panel.cpp:49
+#: ../print_status_panel.cpp:68 ../printertune_panel.cpp:49
 msgid "Retract"
 msgstr "Geri Çek"
 
@@ -447,11 +483,11 @@ msgstr "Geri Çekme Uzunluğu"
 msgid "Retract Speed"
 msgstr "Geri Çekme Hızı"
 
-#: ../bedmesh_panel.cpp:45 ../bedmesh_panel.cpp:185 ../inputshaper_panel.cpp:71
+#: ../bedmesh_panel.cpp:46 ../bedmesh_panel.cpp:189 ../inputshaper_panel.cpp:72
 msgid "Save"
 msgstr "Kaydet"
 
-#: ../bedmesh_panel.cpp:179
+#: ../bedmesh_panel.cpp:183
 msgid "Saving the profile will restart the printer."
 msgstr "Profili kaydetmek yazıcıyı yeniden başlatır."
 
@@ -459,27 +495,23 @@ msgstr "Profili kaydetmek yazıcıyı yeniden başlatır."
 msgid "Screen off"
 msgstr "Ekranı Kapat"
 
-#: ../bedmesh_panel.cpp:636
+#: ../bedmesh_panel.cpp:640
 msgid "Screw"
 msgstr "Vida"
 
-#: ../bedmesh_panel.cpp:139 ../bedmesh_panel.cpp:507
+#: ../bedmesh_panel.cpp:143 ../bedmesh_panel.cpp:511
 msgid "Screw adjustment"
 msgstr "Vida Ayarı"
 
-#: ../belts_calibration_panel.cpp:36
+#: ../belts_calibration_panel.cpp:37
 msgid "Shake Belts"
 msgstr "Kayışları Sars"
 
-#: ../spoolman_panel.cpp:62
-msgid "Archived"
-msgstr "Arşiv"
-
-#: ../macros_panel.cpp:27
+#: ../macros_panel.cpp:28
 msgid "Show Hidden"
 msgstr "Gizlileri Göster"
 
-#: ../print_panel.cpp:131
+#: ../print_panel.cpp:136
 msgid "Show task"
 msgstr "Görevi Göster"
 
@@ -499,19 +531,27 @@ msgstr "Hız-"
 msgid "Square Corner Velocity (mm/s)"
 msgstr "Köşe Hızı (SCV)(mm/s)"
 
-#: ../fan_panel.cpp:37
+#: ../fan_panel.cpp:38
 msgid "Stop"
 msgstr "Dur"
 
-#: ../setting_panel.cpp:63 ../setting_panel.cpp:65
+#: ../setting_panel.cpp:65 ../setting_panel.cpp:67
 msgid "System"
 msgstr "Sistem"
+
+#: ../sysinfo_panel.cpp:325
+msgid "Theme"
+msgstr "Tema"
+
+#: ../sysinfo_panel.cpp:445
+msgid "Translucent"
+msgstr "Yarı saydam"
 
 #: ../homing_panel.cpp:32
 msgid "Travel distance (mm)"
 msgstr "Hareket Mesafesi (mm)"
 
-#: ../extruder_panel.cpp:41
+#: ../extruder_panel.cpp:47
 msgid "Unload"
 msgstr "Boşalt"
 
@@ -527,7 +567,7 @@ msgstr "Geri Dönüş Hızı"
 msgid "Velocity (mm/s)"
 msgstr "Hız (mm/s)"
 
-#: ../pid_panel.cpp:29
+#: ../pid_panel.cpp:35
 msgid "Weight"
 msgstr "Ağırlık"
 
@@ -542,84 +582,70 @@ msgstr ""
 "Süre: {}\n"
 "Boyut: {} MB"
 
-#: ../init_panel.cpp:29
+#: ../init_panel.cpp:30
 msgid "Welcome to Guppy Screen. Use the settings to add your printer."
 msgstr "Guppy Screen'e hoş geldiniz. Yazıcınızı ayarlardan ekleyin."
 
-#: ../inputshaper_panel.cpp:87
+#: ../inputshaper_panel.cpp:88
 msgid "X Frequency Response"
 msgstr "X Frekans Tepkisi"
 
-#: ../inputshaper_panel.cpp:97
+#: ../inputshaper_panel.cpp:99
 msgid "Y Frequency Response"
 msgstr "Y Frekans Tepkisi"
+
+#: ../sysinfo_panel.cpp:329
+msgid "Yellow"
+msgstr "Sarı"
 
 #: ../finetune_panel.cpp:37
 msgid "Z Reset"
 msgstr "Z'yi Sıfırla"
 
-#: ../utils.cpp:273
+#: ../utils.cpp:275
 msgid "d "
 msgstr "g "
 
-#: ../utils.cpp:276
+#: ../main_panel.cpp:589 ../main_panel.cpp:591
+msgid "display_name"
+msgstr ""
+
+#: ../utils.cpp:278
 msgid "h "
 msgstr "s "
 
-#: ../print_status_panel.cpp:411 ../print_status_panel.cpp:1009
+#: ../print_status_panel.cpp:421 ../print_status_panel.cpp:1029
 msgid "m"
 msgstr "m"
 
-#: ../utils.cpp:279
+#: ../utils.cpp:281
 msgid "min "
 msgstr "d "
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:60 ../finetune_panel.cpp:61
 #: ../finetune_panel.cpp:175 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:89
-#: ../print_status_panel.cpp:90 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:451
-#: ../print_status_panel.cpp:565 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:784 ../print_status_panel.cpp:840
+#: ../print_status_panel.cpp:92 ../print_status_panel.cpp:93
+#: ../print_status_panel.cpp:94 ../print_status_panel.cpp:417
+#: ../print_status_panel.cpp:418 ../print_status_panel.cpp:463
+#: ../print_status_panel.cpp:577 ../print_status_panel.cpp:793
+#: ../print_status_panel.cpp:799 ../print_status_panel.cpp:855
 msgid "mm"
 msgstr "mm"
 
 #: ../finetune_panel.cpp:49 ../finetune_panel.cpp:61 ../finetune_panel.cpp:180
-#: ../print_status_panel.cpp:88 ../print_status_panel.cpp:90
-#: ../print_status_panel.cpp:96 ../print_status_panel.cpp:407
-#: ../print_status_panel.cpp:408 ../print_status_panel.cpp:409
-#: ../print_status_panel.cpp:451 ../print_status_panel.cpp:778
-#: ../print_status_panel.cpp:840 ../utils.cpp:281
+#: ../print_status_panel.cpp:92 ../print_status_panel.cpp:94
+#: ../print_status_panel.cpp:100 ../print_status_panel.cpp:417
+#: ../print_status_panel.cpp:418 ../print_status_panel.cpp:419
+#: ../print_status_panel.cpp:463 ../print_status_panel.cpp:793
+#: ../print_status_panel.cpp:855 ../utils.cpp:283
 msgid "s"
 msgstr "sn"
 
-#: ../sysinfo_panel.cpp
-msgid "Theme"
-msgstr "Tema"
+#~ msgid "Refresh"
+#~ msgstr "Yenile"
 
-#: ../sysinfo_panel.cpp
-msgid "Blue"
-msgstr "Mavi"
-
-#: ../sysinfo_panel.cpp
-msgid "Red"
-msgstr "Kırmızı"
-
-#: ../sysinfo_panel.cpp
-msgid "Green"
-msgstr "Yeşil"
-
-#: ../sysinfo_panel.cpp
-msgid "Purple"
-msgstr "Mor"
-
-#: ../sysinfo_panel.cpp
-msgid "Pink"
-msgstr "Pembe"
-
-#: ../sysinfo_panel.cpp
-msgid "Yellow"
-msgstr "Sarı"
+#~ msgid "Show Archived"
+#~ msgstr "Arşivlenmişleri Göster"
 
 #~ msgid "External circulation"
 #~ msgstr "Harici Dolaşım"
@@ -644,11 +670,3 @@ msgstr "Sarı"
 
 #~ msgid "Status"
 #~ msgstr "Durum"
-
-#: ../sysinfo_panel.cpp
-msgid "Quick LED control"
-msgstr "Hızlı LED kontrolü"
-
-#: ../sysinfo_panel.cpp
-msgid "LED brightness"
-msgstr "LED parlaklığı"
