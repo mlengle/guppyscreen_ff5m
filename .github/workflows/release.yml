@@ -87,9 +87,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - model: ad5x
-            sdk: mipsel-zmod-ad5x.tar.gz
-            sha256: e492d11f9e8a87c60b01f1221294d9ab72ec47e9c1f970be936e48d18c36156e
           - model: ad5m
             sdk: arm-zmod-ad5m.tar.gz
             sha256: 346a0e1cab48a1ba0c2b933a7f1f05a3a0b061b602097037a91f9f58637d1dd4
