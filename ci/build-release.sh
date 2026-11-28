@@ -71,7 +71,7 @@ import sys
 model = sys.argv[1]
 info = {
     "project_name": "guppyscreen_ff5m",
-    "project_owner": "ghzserg",
+    "project_owner": os.environ.get("GITHUB_REPOSITORY_OWNER", "ghzserg"),
     "version": os.environ["GUPPYSCREEN_VERSION"],
     "asset_name": f"guppyscreen-{model}.zip",
 }
