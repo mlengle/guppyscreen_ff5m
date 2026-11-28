@@ -1,7 +1,7 @@
 // Фон панелей: панели, залитые плоским цветом карточки темы, сохраняют его
 // (#282B30, как в upstream) или заливаются плиткой из PNG, выбранного в
 // "background" в guppyconfig.json (backgrounds/<имя>.png рядом), на одной
-// сетке от начала координат экрана (patches/0008), так что соседние
+// сетке от начала координат экрана, так что соседние
 // контейнеры стыкуются без швов. "none" и "translucent" — тоже цвет карточки
 // (с непрозрачными или полупрозрачными плитками). Прозрачные пиксели PNG
 // показывают цвет карточки.
@@ -120,7 +120,7 @@ TEST_CASE("a background PNG is tiled once on one screen grid") {
   {
     std::lock_guard<std::mutex> lock(GuppyScreen::get()->get_lock());
     std::function<void(lv_obj_t *, bool)> walk = [&](lv_obj_t *o, bool inside) {
-      bool b = lv_obj_get_style_bg_img_src(o, 0) == t;
+      bool b = GuppyScreen::paints_bg(o);
       tiled += b;
       nested += b && inside && !lv_obj_has_flag(o, LV_OBJ_FLAG_CLICKABLE);
       for (uint32_t i = 0; i < lv_obj_get_child_cnt(o); i++) walk(lv_obj_get_child(o, i), inside || b);
@@ -354,7 +354,7 @@ TEST_CASE("the Input Shaper graphs paint the background so an enlarged one hides
     std::lock_guard<std::mutex> lock(GuppyScreen::get()->get_lock());
     lv_obj_t *graph = lv_obj_get_parent(label);
     CHECK(lv_obj_get_style_bg_opa(graph, 0) == LV_OPA_COVER);
-    CHECK(lv_obj_get_style_bg_img_src(graph, 0) == GuppyScreen::bg_tile_src());
+    CHECK(GuppyScreen::paints_bg(graph));
   }
 }
 
@@ -372,7 +372,7 @@ namespace {
 
 // Видна ли за `o` текстура: свой фон — плитка или он прозрачен.
 bool shows_tile(lv_obj_t *o) {
-  return lv_obj_get_style_bg_opa(o, 0) == LV_OPA_TRANSP || lv_obj_get_style_bg_img_src(o, 0) == GuppyScreen::bg_tile_src();
+  return lv_obj_get_style_bg_opa(o, 0) == LV_OPA_TRANSP || GuppyScreen::paints_bg(o);
 }
 
 void start_with_tile(FakeMoonraker &moonraker) {
