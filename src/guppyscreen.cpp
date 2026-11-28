@@ -144,7 +144,7 @@ GuppyScreen *GuppyScreen::init(std::function<void(lv_color_t, lv_color_t)> hal_i
 
   load_bg_tile(conf);
   lv_style_init(&style_bg);
-  set_bg_style();
+  lv_style_set_bg_color(&style_bg, BG_CARD);  // плитку рисует draw_tiles
   lv_style_init(&style_see_through);
   lv_style_set_bg_opa(&style_see_through, LV_OPA_TRANSP);
   lv_style_init(&style_tint);
@@ -423,22 +423,48 @@ bool GuppyScreen::decode_bg_tile(const std::string &path, lv_img_dsc_t *dsc) {
   return true;
 }
 
-// style_bg рисует цвет карточки и плитку, если она есть.
-void GuppyScreen::set_bg_style() {
-  lv_style_set_bg_color(&style_bg, BG_CARD);
-  if (const lv_img_dsc_t *tile = bg_tile_src()) {
-    lv_style_set_bg_img_src(&style_bg, tile);
-    lv_style_set_bg_img_tiled(&style_bg, true);
-  } else {
-    lv_style_remove_prop(&style_bg, LV_STYLE_BG_IMG_SRC);
-  }
-}
-
 static bool has_style(lv_obj_t *o, const lv_style_t *style) {
   for (uint32_t i = 0; i < o->style_cnt; i++)
     if (o->styles[i].style == style) return true;
   return false;
 }
+
+// Плитка поверх цвета карточки (после него рисует класс объекта), под
+// детьми. Плитки лежат на сетке от начала координат экрана, а не объекта:
+// соседние объекты с фоном стыкуются без швов. Рисуются только плитки,
+// попавшие в перерисовываемую область, и только внутри рамки.
+static void draw_tiles(lv_event_t *e) {
+  const lv_img_dsc_t *tile = GuppyScreen::bg_tile_src();
+  if (tile == NULL) return;
+  lv_obj_t *obj = lv_event_get_target(e);
+  lv_draw_ctx_t *ctx = lv_event_get_draw_ctx(e);
+  lv_area_t area, clip;
+  lv_obj_get_coords(obj, &area);
+  const lv_coord_t border = lv_obj_get_style_border_width(obj, 0);
+  lv_area_increase(&area, -border, -border);
+  if (!_lv_area_intersect(&clip, &area, ctx->clip_area)) return;
+  const lv_area_t *clip_ori = ctx->clip_area;
+  ctx->clip_area = &clip;
+  lv_draw_img_dsc_t dsc;
+  lv_draw_img_dsc_init(&dsc);
+  const lv_coord_t w = tile->header.w, h = tile->header.h;
+  lv_area_t t;
+  for (t.y1 = clip.y1 - ((clip.y1 % h) + h) % h; t.y1 <= clip.y2; t.y1 += h) {
+    t.y2 = t.y1 + h - 1;
+    for (t.x1 = clip.x1 - ((clip.x1 % w) + w) % w; t.x1 <= clip.x2; t.x1 += w) {
+      t.x2 = t.x1 + w - 1;
+      lv_draw_img(ctx, &dsc, &t, tile);
+    }
+  }
+  ctx->clip_area = clip_ori;
+}
+
+void GuppyScreen::own_bg(lv_obj_t *o) {
+  lv_obj_add_style(o, &style_bg, 0);
+  lv_obj_add_event_cb(o, draw_tiles, LV_EVENT_DRAW_MAIN, NULL);
+}
+
+bool GuppyScreen::paints_bg(lv_obj_t *o) { return has_style(o, &style_bg); }
 
 // См. apply_bg_texture. `behind_bg`: за `o` виден style_bg.
 bool GuppyScreen::bg_walk(lv_obj_t *o, bool behind_bg) {
@@ -451,7 +477,8 @@ bool GuppyScreen::bg_walk(lv_obj_t *o, bool behind_bg) {
       o != lv_scr_act() && o != Nav::get().content() &&
       lv_obj_check_type(o, &lv_obj_class) &&
       lv_color_to32(lv_obj_get_style_bg_color(o, 0)) == lv_color_to32(BG_CARD)) {
-    lv_obj_add_style(o, behind_bg ? &style_see_through : &style_bg, 0);
+    if (behind_bg) lv_obj_add_style(o, &style_see_through, 0);
+    else own_bg(o);
     changed = children_behind = true;
   } else {
     children_behind = opa == LV_OPA_TRANSP ? behind_bg : has_style(o, &style_bg);
@@ -469,7 +496,7 @@ bool GuppyScreen::bg_walk(lv_obj_t *o, bool behind_bg) {
 // только у ближайшего предка с фоном уже нет style_bg. Тогда контейнер
 // становится прозрачным и показывает фон предка, так что каждая
 // перерисовываемая область рисуется один раз, а не на каждом уровне
-// вложенности. Патч 0008 кладёт плитки на одну сетку от начала координат
+// вложенности. draw_tiles кладёт плитки на одну сетку от начала координат
 // экрана, поэтому вид тот же, без швов. Кнопки и контейнеры со своим цветом
 // его сохраняют. Вызывать после создания панелей; уже обработанные объекты
 // пропускаются.
@@ -521,8 +548,7 @@ void GuppyScreen::set_background(BgMode mode, const std::string &name) {
     bg_mode = BG_TRANSLUCENT;
   }  // иначе остаётся прежний фон, конфиг не меняется
 
-  set_bg_style();
-  lv_obj_report_style_change(&style_bg);
+  lv_obj_report_style_change(&style_bg);  // перерисовать фон с новой плиткой
   apply_bg_texture();  // панели, созданные с тех пор (обновляет только их)
   if (translucent() != was_translucent) {  // между текстурами плитки не меняются
     fill_tint_styles();

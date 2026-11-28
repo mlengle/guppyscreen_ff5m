@@ -43,7 +43,6 @@ class GuppyScreen {
   static void load_bg_tile(class Config *conf);
   static bool use_tile(const std::string &path);
   static bool decode_bg_tile(const std::string &path, lv_img_dsc_t *dsc);
-  static void set_bg_style();
   static bool bg_walk(lv_obj_t *o, bool behind_bg);
   static lv_style_t style_imgbtn_default;
   static lv_style_t style_imgbtn_pressed;
@@ -80,7 +79,8 @@ class GuppyScreen {
   static void new_theme_apply_cb(lv_theme_t *th, lv_obj_t *obj);
   static void apply_bg_texture(lv_obj_t *root = NULL);  // NULL: весь экран
   // Контейнер, разворачиваемый поверх соседей (графики), рисует фон сам, а не становится прозрачным.
-  static void own_bg(lv_obj_t *o) { lv_obj_add_style(o, &style_bg, 0); }
+  static void own_bg(lv_obj_t *o);
+  static bool paints_bg(lv_obj_t *o);  // рисует ли `o` фон панелей (own_bg)
   static const lv_img_dsc_t *bg_tile_src() { return bg_dsc.data != NULL ? &bg_dsc : NULL; }
   static BgMode background_mode() { return bg_mode; }
   static bool translucent() { return bg_mode != BG_THEME; }  // плитки полупрозрачны
